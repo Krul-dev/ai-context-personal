@@ -22,3 +22,10 @@ The format follows the conventions established by [Keep a Changelog](https://kee
   provisioned Personal-Global Context.
 - CC BY 4.0 licensing for the original intellectual contents of the
   index, independently of indexed and locally provisioned package licenses.
+
+### Changed
+
+- Updated the Core Personal AI-Context Package
+  (`ai-context-personal-core`) registration from version 0.2.0
+  to 0.2.1, including its release, source commit, package directory
+  and license references, and aligned the repository README.
