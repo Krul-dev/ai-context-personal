@@ -17,18 +17,20 @@ This repository is the Personal AI-Context Package Index of Raul Gomez. It suppo
 
 Consult the [package index](index/README.md) to identify available packages and their authoritative sources. This repository indexes packages rather than replacing their authoritative repositories or implementing package management operations.
 
+The first registered package is the Core Personal AI-Context Package, version 0.2.0. Its registration identifies the published source, applicability, licensing and manual provisioning requirements. Registration does not provision or initialize local context.
+
 ## Local context provisioning
 
-1. Obtain the desired revision of [ai-context-personal-core](https://github.com/Krul-dev/ai-context-personal-core).
+1. Obtain the Core Personal AI-Context Package release identified in the [package index](index/README.md).
 2. Copy the complete contents of its `ai-context/personal-repository/` directory into this repository's `ai-context/personal-global/` directory, preserving the entry points, license and all modules.
-3. Record the source revision locally for traceability.
+3. Record the source version and commit locally for traceability.
 4. Start a fresh AI entity session and follow the initialization procedure in [AGENTS.md](AGENTS.md).
 
 The provisioned directory is excluded from Git tracking. Changes to installed copies do not update the authoritative source. Refresh the local copy manually when necessary.
 
 ## Status
 
-This is an initial reference implementation. Package registration and provisioning are manual; machine-readable registration, dependency resolution and automated provisioning remain pending specification.
+This initial reference implementation contains one formal package registration. Registration and provisioning remain manual, and the human-readable index structure remains provisional pending the AI Context Management technical specifications. Machine-readable registration, dependency resolution and automated provisioning remain pending specification.
 
 ## Authorship and licensing
 

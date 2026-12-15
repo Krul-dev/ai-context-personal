@@ -8,6 +8,11 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ### Added
 
+- First formal package registration: Core Personal AI-Context
+  Package (`ai-context-personal-core`), version 0.2.0, including
+  its authoritative source, release and source commit, purpose,
+  CC BY 4.0 license, intended applicability and manual provisioning
+  requirements.
 - Initial repository documentation and human-readable package index,
   with the Core Personal AI-Context Package identified as a candidate
   for registration.

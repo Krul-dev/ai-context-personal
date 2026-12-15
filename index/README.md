@@ -1,17 +1,63 @@
 # Package index
 
-This directory provides the initial human-readable index of Raul Gomez's Personal AI-Context Packages. Packages are maintained in their authoritative source repositories.
+This directory indexes Raul Gomez's Personal AI-Context Packages.
+Package contents are maintained in their authoritative repositories.
+Registration records discovery information; it does not install,
+provision or initialize a package.
 
-## Package registrations
+## Registered packages
 
-No packages have been formally registered yet.
+### Core Personal AI-Context Package
 
-## Candidate package
+| Item | Registration |
+|---|---|
+| Package | `ai-context-personal-core` |
+| Author and context owner | Raul Gomez |
+| Authoritative source | [Krul-dev/ai-context-personal-core](https://github.com/Krul-dev/ai-context-personal-core) |
+| Registered version | [0.2.0 — release v0.2.0](https://github.com/Krul-dev/ai-context-personal-core/releases/tag/v0.2.0) |
+| Source commit | `ef4a2a5538d25f8b76af273c2d2ca46b66c27814` |
+| Package directory | [`ai-context/personal-repository/` at v0.2.0](https://github.com/Krul-dev/ai-context-personal-core/tree/v0.2.0/ai-context/personal-repository) |
+| License | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/Krul-dev/ai-context-personal-core/blob/v0.2.0/ai-context/personal-repository/LICENSE.md) |
+| Intended applicability | Raul Gomez's Personal-Global Context across working environments |
 
-| Package | Authoritative source | Intended scope |
-|---|---|---|
-| `ai-context-personal-core` | [Krul-dev/ai-context-personal-core](https://github.com/Krul-dev/ai-context-personal-core) | Personal-Global Context |
+The package supports consistent AI-assisted collaboration through
+reusable personal instructions, preferences and knowledge. It contains
+seven modules covering communication, collaboration, workflow,
+information management, repository management, context management
+and personal identity.
 
-The core package is the intended first registration. Its release version and registration details will be established after review. This candidate entry does not constitute a formal registration or dependency declaration.
+The package contains Raul Gomez's personal context. Other context
+owners may study and adapt it; portability across environments does
+not establish applicability to other people. Each module applies
+according to its declared scope.
 
-The index format is provisional pending the AI Context Management technical specifications.
+#### Manual provisioning and initialization
+
+1. Obtain the registered release from the authoritative source.
+2. Copy the complete contents of `ai-context/personal-repository/`
+   into the consuming repository's `ai-context/personal-global/`.
+   Preserve `README.md`, `AGENTS.md`, `LICENSE.md` and all seven
+   modules in `ai-context-modules/`.
+3. Record the source version and commit locally for traceability,
+   and keep the provisioned context excluded from Git tracking.
+4. Explicitly select the package in the consuming repository's root
+   `AGENTS.md`, requiring consultation of the copied `AGENTS.md`
+   and establishing applicable context sources and precedence.
+5. Initialize context by following that entry point and consulting
+   all required modules and additional applicable context.
+
+Preserve attribution and licensing notices when distributing copies,
+and identify modifications as required by the package license.
+Consult the linked license for the complete terms.
+
+A locally provisioned copy has its own provisioning state. This
+registration does not establish which version any environment has
+provisioned or whether an AI session has initialized it. Changes to
+local copies do not update the authoritative source.
+
+## Index conventions
+
+Registration and provisioning remain manual. This human-readable
+structure is provisional pending the AI Context Management technical
+specifications. It defines no machine-readable manifest, dependency
+declaration, lockfile or automated provisioning mechanism.
