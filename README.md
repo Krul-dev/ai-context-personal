@@ -17,7 +17,7 @@ This repository is the Personal AI-Context Package Index of Raul Gomez. It suppo
 
 Consult the [package index](index/README.md) to identify available packages and their authoritative sources. This repository indexes packages rather than replacing their authoritative repositories or implementing package management operations.
 
-The Core Personal AI-Context Package is currently registered at version 0.2.1. Its registration identifies the published source, applicability, licensing and manual provisioning requirements. Registration does not provision or initialize local context.
+The Core Personal AI-Context Package is currently registered at version 0.2.2. Its registration identifies the published source, applicability, licensing and manual provisioning requirements. Registration does not provision or initialize local context.
 
 ## Local context provisioning
 

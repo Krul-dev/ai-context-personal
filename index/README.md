@@ -14,10 +14,10 @@ provision or initialize a package.
 | Package | `ai-context-personal-core` |
 | Author and context owner | Raul Gomez |
 | Authoritative source | [Krul-dev/ai-context-personal-core](https://github.com/Krul-dev/ai-context-personal-core) |
-| Registered version | [0.2.1 — release v0.2.1](https://github.com/Krul-dev/ai-context-personal-core/releases/tag/v0.2.1) |
-| Source commit | `647263d90b057b863b40ad4325ef41f9ea167d22` |
-| Package directory | [`ai-context/personal-repository/` at v0.2.1](https://github.com/Krul-dev/ai-context-personal-core/tree/v0.2.1/ai-context/personal-repository) |
-| License | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/Krul-dev/ai-context-personal-core/blob/v0.2.1/ai-context/personal-repository/LICENSE.md) |
+| Registered version | [0.2.2 — release v0.2.2](https://github.com/Krul-dev/ai-context-personal-core/releases/tag/v0.2.2) |
+| Source commit | `f92a7a9b8f1f0dc2ada81a0086388d19289896fa` |
+| Package directory | [`ai-context/personal-repository/` at v0.2.2](https://github.com/Krul-dev/ai-context-personal-core/tree/v0.2.2/ai-context/personal-repository) |
+| License | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/Krul-dev/ai-context-personal-core/blob/v0.2.2/ai-context/personal-repository/LICENSE.md) |
 | Intended applicability | Raul Gomez's Personal-Global Context across working environments |
 
 The package supports consistent AI-assisted collaboration through

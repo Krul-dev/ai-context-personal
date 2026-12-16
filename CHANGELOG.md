@@ -29,3 +29,7 @@ The format follows the conventions established by [Keep a Changelog](https://kee
   (`ai-context-personal-core`) registration from version 0.2.0
   to 0.2.1, including its release, source commit, package directory
   and license references, and aligned the repository README.
+- Updated the Core Personal AI-Context Package
+  (`ai-context-personal-core`) registration from version 0.2.1
+  to 0.2.2, including its release, source commit, package directory
+  and license references, and aligned the repository README.
